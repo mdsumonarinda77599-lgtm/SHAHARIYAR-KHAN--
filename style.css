@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: black;
+    color: white;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    color: red;
+    text-decoration: dashed;
+}
+
+.m-h-s {
+    height: 6%;
+    width: 100%;
+    border: 1px solid rgb(14, 13, 13);
+    background-color: white;
+}
+
+.sociel-link-section {
+    height: 100%;
+    width: 30%;
+    border: 1px solid rgb(206, 88, 88);
+    float: left;
+}
+
+.about-us-section {
+    height: 100%;
+    width: 67%;
+    border: 1px solid rgb(88, 206, 141);
+    float: left;
+
+}
+
+.s-link-1 {
+    height: 100%;
+    width: 20px;
+    border: 1px solid rebeccapurple;
+    float: left;
+    margin-top: 0px;
+}
+
+.khan {
+    margin: 10px 0px 0px 4px
+}
+
+ul>li {
+    float: left;
+    font-size: 8px;
+    list-style: none;
+
+}
+
+.about-links>ul {
+    display: flex;
+    list-style: none;
+    gap: 5px;
+    position: absolute;
+    right: 0px;
+    margin-right: 5px;
+    padding: 10px 3px 0px 0px;
+}
+
+.w-cover-photo {
+    height: 230px;
+    width: 100%;
+    background: url("WhatsApp Image 2026-04-04 at 9.00.16 AM.jpeg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    border: 2px solid black
+}
+
+.t-n {
+    height: 100px;
+    width: 100%;
+    border: 1px solid white;
+    border-radius: 10px;
+    color: blanchedalmond;
+}
+
+.w-bc-photo {
+    height: 500px;
+    width: 100%;
+    background: url("Screenshot_3.png");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    border: 2px solid black
+}
+
+.w-c-photo {
+    height: 340px;
+    width: 100%;
+    background: url("578259972_836489282265558_2352757057160203693_n.jpg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+
+}
+
+.w-c-photo-1 {
+    height: 230px;
+    width: 100%;
+    background: url("Screenshot_2.png");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+
+}
+
+.w-c-photo-2 {
+    height: 350px;
+    width: 100%;
+    background: url("website-photo-image.jpg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+
+}
+
+.w-c-photo-3 {
+    height: 420px;
+    width: 100%;
+    background: url("WhatsApp Image 2025-07-07 at 00.47.11_143b72aa.jpg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+
+}
+
+.w-c-photo-4 {
+    height: 380px;
+    width: 100%;
+    background: url("WhatsApp Image 2025-12-05 at 6.01.48 PM (1).jpeg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+
+}
+
+.w-c-photo-5 {
+    height: 380px;
+    width: 100%;
+    background: url("WhatsApp Image 2025-09-09 at 00.50.56_353fe331.jpg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+
+}
